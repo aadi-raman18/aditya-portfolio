@@ -10,6 +10,6 @@ const Terminal=dynamic(()=>import('@/components/widgets/education').then(m=>m.Te
 const Architecture=dynamic(()=>import('@/components/widgets/education').then(m=>m.Architecture),{loading});
 const Algorithms=dynamic(()=>import('@/components/widgets/algorithms').then(m=>m.Algorithms),{loading});
 const Research=dynamic(()=>import('@/components/widgets/explorers').then(m=>m.Research),{loading});
-const Skills=dynamic(()=>import('@/components/widgets/explorers').then(m=>m.SkillsExplorer),{loading});
+const Skills=dynamic(()=>import('@/components/widgets/skills-graph').then(m=>m.SkillsGraph),{loading});
 const Github=dynamic(()=>import('@/components/widgets/explorers').then(m=>m.GithubExplorer),{loading});
 export function WidgetLoader({id}:{id:WidgetId}){switch(id){case 'decisionforge':return <DecisionForge/>;case 'atlas':return <Atlas/>;case 'blocktrust':return <BlockTrust/>;case 'neural-network':return <Neural/>;case 'terminal':return <Terminal/>;case 'architecture':return <Architecture/>;case 'algorithms':return <Algorithms/>;case 'research':return <Research/>;case 'skills':return <Skills/>;case 'github':return <Github/>}}
