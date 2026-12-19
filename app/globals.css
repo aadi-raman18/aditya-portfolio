@@ -35,3 +35,5 @@ html,body{overflow-x:clip}
 @media(prefers-reduced-motion:reduce){.sculpture-geometry,.constellation-map{transition:none}}
 .orbit-node{transform:translate(-50%,-50%) translate(var(--attract-x,0px),var(--attract-y,0px))}.hero-art:before{background:radial-gradient(circle at var(--light-x,50%) var(--light-y,50%),#8b5cf625,transparent 65%)}.hero-art:has(.orbit-selected-0) .ring-a,.hero-art:has(.orbit-selected-1) .ring-b,.hero-art:has(.orbit-selected-2) .ring-c{border-color:#8ad7df}.hero-art .ring-a{rotate:var(--orbit-velocity,0deg)}.hero-art .ring-b{rotate:calc(var(--orbit-velocity,0deg) * -1)}.constellation-path.active{stroke:#79b4bc;opacity:1}.constellation-signal{fill:var(--emerald);opacity:.8}@media(prefers-reduced-motion:reduce){.constellation-signal{display:none}}
 .tech-orbit-node{min-width:44px;min-height:44px}
+
+@media(max-width:760px){.sculpture-particle:nth-of-type(n+25),.sculpture-line:nth-of-type(n+25){display:none}}
